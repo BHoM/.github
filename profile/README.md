@@ -23,7 +23,7 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
 <!-- WALL:START -->
 <h2 align="center">Our Contributors</h2>
 
-<p align="center"><img alt="Contributors" src="https://img.shields.io/badge/contributors-154-brightgreen?style=flat-square&logo=github&logoColor=white" /></p>
+<p align="center"><img alt="Contributors" src="https://img.shields.io/badge/contributors-157-brightgreen?style=flat-square&logo=github&logoColor=white" /></p>
 
 <p align="center">Thank you to everyone who has contributed to the BHoM.</p>
 
@@ -223,6 +223,9 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
       <a href="https://github.com/hedvigkjellander" title="@hedvigkjellander"><img src="https://github.com/hedvigkjellander.png?size=200" width="100" height="100" alt="Hedvig Kjellander" /><br/><sub><b>Hedvig Kjellander</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
+      <a href="https://github.com/Iain11" title="@Iain11"><img src="https://github.com/Iain11.png?size=200" width="100" height="100" alt="Iain Hermansson" /><br/><sub><b>Iain Hermansson</b></sub></a>
+    </td>
+    <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/IsakLarbornBH" title="@IsakLarbornBH"><img src="https://github.com/IsakLarbornBH.png?size=200" width="100" height="100" alt="Isak Larborn" /><br/><sub><b>Isak Larborn</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
@@ -231,16 +234,19 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/izzylys" title="@izzylys"><img src="https://github.com/izzylys.png?size=200" width="100" height="100" alt="izzy lys" /><br/><sub><b>izzy lys</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/jtrainor1" title="@jtrainor1"><img src="https://github.com/jtrainor1.png?size=200" width="100" height="100" alt="Jack Trainor" /><br/><sub><b>Jack Trainor</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/jacosoft" title="@jacosoft"><img src="https://github.com/jacosoft.png?size=200" width="100" height="100" alt="Jaco Bekker" /><br/><sub><b>Jaco Bekker</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/jamesramsden-bh" title="@jamesramsden-bh"><img src="https://github.com/jamesramsden-bh.png?size=200" width="100" height="100" alt="James Ramsden" /><br/><sub><b>James Ramsden</b></sub></a>
+    </td>
+    <td align="center" valign="top" width="14.29%">
+      <a href="https://github.com/joewalts" title="@joewalts"><img src="https://github.com/joewalts.png?size=200" width="100" height="100" alt="Joe Walton" /><br/><sub><b>Joe Walton</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/johannaisak" title="@johannaisak"><img src="https://github.com/johannaisak.png?size=200" width="100" height="100" alt="Johanna Isaksson" /><br/><sub><b>Johanna Isaksson</b></sub></a>
@@ -251,14 +257,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/JohnSloane" title="@JohnSloane"><img src="https://github.com/JohnSloane.png?size=200" width="100" height="100" alt="John Sloane" /><br/><sub><b>John Sloane</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/JonathanNillius" title="@JonathanNillius"><img src="https://github.com/JonathanNillius.png?size=200" width="100" height="100" alt="Jonathan Nillius" /><br/><sub><b>Jonathan Nillius</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/JoseAguilarBH" title="@JoseAguilarBH"><img src="https://github.com/JoseAguilarBH.png?size=200" width="100" height="100" alt="Jose Castro Aguilar" /><br/><sub><b>Jose Castro Aguilar</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/emidio-piermarini" title="@emidio-piermarini"><img src="https://github.com/emidio-piermarini.png?size=200" width="100" height="100" alt="JS" /><br/><sub><b>JS</b></sub></a>
     </td>
@@ -274,14 +280,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/KalleEdstroem" title="@KalleEdstroem"><img src="https://github.com/KalleEdstroem.png?size=200" width="100" height="100" alt="Kalle Edstroem" /><br/><sub><b>Kalle Edstroem</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/kThorsager" title="@kThorsager"><img src="https://github.com/kThorsager.png?size=200" width="100" height="100" alt="Kalle Thorsager" /><br/><sub><b>Kalle Thorsager</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/theThorsager" title="@theThorsager"><img src="https://github.com/theThorsager.png?size=200" width="100" height="100" alt="Kalle Thorsager" /><br/><sub><b>Kalle Thorsager</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/kprusicka" title="@kprusicka"><img src="https://github.com/kprusicka.png?size=200" width="100" height="100" alt="Karolina Prusicka" /><br/><sub><b>Karolina Prusicka</b></sub></a>
     </td>
@@ -297,14 +303,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/Kenton-Phillips" title="@Kenton-Phillips"><img src="https://github.com/Kenton-Phillips.png?size=200" width="100" height="100" alt="Kenton Phillips" /><br/><sub><b>Kenton Phillips</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/KentonPhillips-BH" title="@KentonPhillips-BH"><img src="https://github.com/KentonPhillips-BH.png?size=200" width="100" height="100" alt="Kenton Phillips" /><br/><sub><b>Kenton Phillips</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/KonradStolarski" title="@KonradStolarski"><img src="https://github.com/KonradStolarski.png?size=200" width="100" height="100" alt="Konrad Stolarski" /><br/><sub><b>Konrad Stolarski</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/linaeriksson" title="@linaeriksson"><img src="https://github.com/linaeriksson.png?size=200" width="100" height="100" alt="Lina Eriksson" /><br/><sub><b>Lina Eriksson</b></sub></a>
     </td>
@@ -320,14 +326,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/lntutor" title="@lntutor"><img src="https://github.com/lntutor.png?size=200" width="100" height="100" alt="Loi Nguyen" /><br/><sub><b>Loi Nguyen</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/lborgenstam" title="@lborgenstam"><img src="https://github.com/lborgenstam.png?size=200" width="100" height="100" alt="Ludvig Borgenstam" /><br/><sub><b>Ludvig Borgenstam</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/fraguada" title="@fraguada"><img src="https://github.com/fraguada.png?size=200" width="100" height="100" alt="Luis E. Fraguada" /><br/><sub><b>Luis E. Fraguada</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/msandmer" title="@msandmer"><img src="https://github.com/msandmer.png?size=200" width="100" height="100" alt="Madelene Sandmer" /><br/><sub><b>Madelene Sandmer</b></sub></a>
     </td>
@@ -343,14 +349,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/Maria1129" title="@Maria1129"><img src="https://github.com/Maria1129.png?size=200" width="100" height="100" alt="Maria Roman" /><br/><sub><b>Maria Roman</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/mariatjader" title="@mariatjader"><img src="https://github.com/mariatjader.png?size=200" width="100" height="100" alt="Maria Tjader" /><br/><sub><b>Maria Tjader</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/mcunliffe84" title="@mcunliffe84"><img src="https://github.com/mcunliffe84.png?size=200" width="100" height="100" alt="Mark Cunliffe" /><br/><sub><b>Mark Cunliffe</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/MartinHenriksen" title="@MartinHenriksen"><img src="https://github.com/MartinHenriksen.png?size=200" width="100" height="100" alt="Martin B. Henriksen" /><br/><sub><b>Martin B. Henriksen</b></sub></a>
     </td>
@@ -366,14 +372,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/MatildaSvenssonBH" title="@MatildaSvenssonBH"><img src="https://github.com/MatildaSvenssonBH.png?size=200" width="100" height="100" alt="Matilda Svensson" /><br/><sub><b>Matilda Svensson</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/teocomi" title="@teocomi"><img src="https://github.com/teocomi.png?size=200" width="100" height="100" alt="Matteo Cominetti" /><br/><sub><b>Matteo Cominetti</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/mswaidan" title="@mswaidan"><img src="https://github.com/mswaidan.png?size=200" width="100" height="100" alt="Matthew Swaidan" /><br/><sub><b>Matthew Swaidan</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/MayaAroraJonsson" title="@MayaAroraJonsson"><img src="https://github.com/MayaAroraJonsson.png?size=200" width="100" height="100" alt="Maya Arora-Jonsson" /><br/><sub><b>Maya Arora-Jonsson</b></sub></a>
     </td>
@@ -389,14 +395,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/michal-pekacki" title="@michal-pekacki"><img src="https://github.com/michal-pekacki.png?size=200" width="100" height="100" alt="Michal Pekacki" /><br/><sub><b>Michal Pekacki</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/MILeach" title="@MILeach"><img src="https://github.com/MILeach.png?size=200" width="100" height="100" alt="MILeach" /><br/><sub><b>MILeach</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/milogillot-BH" title="@milogillot-BH"><img src="https://github.com/milogillot-BH.png?size=200" width="100" height="100" alt="Milo Gillot" /><br/><sub><b>Milo Gillot</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/mishaelnuh" title="@mishaelnuh"><img src="https://github.com/mishaelnuh.png?size=200" width="100" height="100" alt="Mish Nuh" /><br/><sub><b>Mish Nuh</b></sub></a>
     </td>
@@ -412,14 +418,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/njsmithies" title="@njsmithies"><img src="https://github.com/njsmithies.png?size=200" width="100" height="100" alt="Nicola Smithies" /><br/><sub><b>Nicola Smithies</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/non-manifold" title="@non-manifold"><img src="https://github.com/non-manifold.png?size=200" width="100" height="100" alt="non-manifold" /><br/><sub><b>non-manifold</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/ofekbruhis" title="@ofekbruhis"><img src="https://github.com/ofekbruhis.png?size=200" width="100" height="100" alt="Ofek Bruhis" /><br/><sub><b>Ofek Bruhis</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/staintono" title="@staintono"><img src="https://github.com/staintono.png?size=200" width="100" height="100" alt="Oliver Stainton" /><br/><sub><b>Oliver Stainton</b></sub></a>
     </td>
@@ -435,14 +441,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/pawelbaran" title="@pawelbaran"><img src="https://github.com/pawelbaran.png?size=200" width="100" height="100" alt="Pawel Baran" /><br/><sub><b>Pawel Baran</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/harmanpa" title="@harmanpa"><img src="https://github.com/harmanpa.png?size=200" width="100" height="100" alt="Peter Harman" /><br/><sub><b>Peter Harman</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/ptheywood" title="@ptheywood"><img src="https://github.com/ptheywood.png?size=200" width="100" height="100" alt="Peter Heywood" /><br/><sub><b>Peter Heywood</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/peterjamesnugent" title="@peterjamesnugent"><img src="https://github.com/peterjamesnugent.png?size=200" width="100" height="100" alt="Peter Nugent" /><br/><sub><b>Peter Nugent</b></sub></a>
     </td>
@@ -458,14 +464,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/reneschulte" title="@reneschulte"><img src="https://github.com/reneschulte.png?size=200" width="100" height="100" alt="Rene Schulte" /><br/><sub><b>Rene Schulte</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/RichardWhitfield" title="@RichardWhitfield"><img src="https://github.com/RichardWhitfield.png?size=200" width="100" height="100" alt="Richard Whitfield" /><br/><sub><b>Richard Whitfield</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/rwemay" title="@rwemay"><img src="https://github.com/rwemay.png?size=200" width="100" height="100" alt="Rob May" /><br/><sub><b>Rob May</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/Robadob" title="@Robadob"><img src="https://github.com/Robadob.png?size=200" width="100" height="100" alt="Robert Chisholm" /><br/><sub><b>Robert Chisholm</b></sub></a>
     </td>
@@ -481,14 +487,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/SallyPickard" title="@SallyPickard"><img src="https://github.com/SallyPickard.png?size=200" width="100" height="100" alt="Sally Pickard" /><br/><sub><b>Sally Pickard</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/svaz00" title="@svaz00"><img src="https://github.com/svaz00.png?size=200" width="100" height="100" alt="Sam Vazquez" /><br/><sub><b>Sam Vazquez</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/samuelbasimalla" title="@samuelbasimalla"><img src="https://github.com/samuelbasimalla.png?size=200" width="100" height="100" alt="Samuel Basimalla" /><br/><sub><b>Samuel Basimalla</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/sakanni" title="@sakanni"><img src="https://github.com/sakanni.png?size=200" width="100" height="100" alt="Seun Akanni" /><br/><sub><b>Seun Akanni</b></sub></a>
     </td>
@@ -504,14 +510,14 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/Tom-Kingstone" title="@Tom-Kingstone"><img src="https://github.com/Tom-Kingstone.png?size=200" width="100" height="100" alt="Thomas Edward Kingstone" /><br/><sub><b>Thomas Edward Kingstone</b></sub></a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/tiagogrossi" title="@tiagogrossi"><img src="https://github.com/tiagogrossi.png?size=200" width="100" height="100" alt="Tiago Del Grossi" /><br/><sub><b>Tiago Del Grossi</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/tsvilans" title="@tsvilans"><img src="https://github.com/tsvilans.png?size=200" width="100" height="100" alt="Tom Svilans" /><br/><sub><b>Tom Svilans</b></sub></a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/TosteSkDa" title="@TosteSkDa"><img src="https://github.com/TosteSkDa.png?size=200" width="100" height="100" alt="Toste Skanberg Dahlstedt" /><br/><sub><b>Toste Skanberg Dahlstedt</b></sub></a>
     </td>
@@ -525,6 +531,11 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
       <a href="https://github.com/vietle-bh" title="@vietle-bh"><img src="https://github.com/vietle-bh.png?size=200" width="100" height="100" alt="Viet Le" /><br/><sub><b>Viet Le</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
+      <a href="https://github.com/warismehmood0810" title="@warismehmood0810"><img src="https://github.com/warismehmood0810.png?size=200" width="100" height="100" alt="Waris Mehmood" /><br/><sub><b>Waris Mehmood</b></sub></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="14.29%">
       <a href="https://github.com/pearswj" title="@pearswj"><img src="https://github.com/pearswj.png?size=200" width="100" height="100" alt="Will Pearson" /><br/><sub><b>Will Pearson</b></sub></a>
     </td>
     <td align="center" valign="top" width="14.29%">
@@ -536,5 +547,5 @@ Please let us know how can we improve it! Please raise GitHub Issues in the [Doc
   </tr>
 </table>
 
-_Last updated: 2026-11-01_
+_Last updated: 2026-12-02_
 <!-- WALL:END -->
